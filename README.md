@@ -2,11 +2,11 @@
 
 This project is done as part of the Infosys_springboot Internship .
 
-Challenge details - link
+Challenge details - [Link](https://app.powerbi.com/view?r=eyJrIjoiNjg3YjhiYzEtNzUzNy00YTM4LWEyNTAtNDIzOTI4OWRlODEzIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
 
-Live Dashboard - link
+Live Dashboard - [Link](https://app.powerbi.com/view?r=eyJrIjoiNjg3YjhiYzEtNzUzNy00YTM4LWEyNTAtNDIzOTI4OWRlODEzIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
 
-Presentation - link 
+Presentation - [Link](https://lnkd.in/p/gZnrpJU8)
 
 ## Problem statement
 
@@ -49,19 +49,28 @@ Presentation - link
 
 ## Key Business Insights – AtliQ Grands
 
-- Revenue declined by 11.61%, while occupancy (~58%) and customer ratings (~3.26) remained stable, indicating pricing and revenue optimization challenges rather than a major demand decline.
 
-- Mumbai leads in revenue, while Delhi records the highest occupancy but lowest revenue, highlighting pricing imbalances across cities.
+#### **1. Hospital Performance & Mortality**
 
-- Overall occupancy stands at 57.87%, with 232.58K available capacity against 134.59K successful bookings, indicating significant room underutilization.
+Three hospitals experienced KPI declines, with mortality rates increasing by an average of **10%**. Hospital **H008** recorded the highest increase, alongside declining departmental performance.
 
-- Weekend occupancy (74%) is considerably higher than weekdays (51%), revealing weaker weekday demand and opportunities for targeted promotions.
+#### **2. Resource Utilization**
 
-- Elite and Premium categories contribute strongly to revenue and bookings, while Standard rooms and AtliQ Seasons show comparatively weaker performance.
+Resource utilization stood at just **72.19% over five years**, with more than **4 million resources remaining unused**. This highlights significant opportunities to improve resource allocation.
 
-- Cancellations account for 24.78% of bookings, resulting in an estimated 11.63% revenue loss, highlighting the need for better cancellation management.
+#### **3. Patient Journey & LOS**
 
-- Average customer ratings remain at 3.26, with variations across cities and booking platforms, indicating opportunities to improve customer experience and service consistency.
+Average departmental Length of Stay (LOS) was **112 hours (approximately 5 days)**. Most patient transitions occurred between departments and home, indicating a generally consistent patient discharge flow.
+
+#### **4. Departmental Efficiency**
+
+Overall departmental efficiency declined by **39%**, while individual departments dropped by an average of **6%**. Resource idling may be one of the contributing factors.
+
+#### **5. Overall Hospital Performance**
+
+Most hospitals maintained relatively stable KPI performance over five years, with minor fluctuations. However, excess resource availability presents opportunities to improve operational efficiency.
+
+
 
 
 
