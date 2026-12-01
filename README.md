@@ -2,7 +2,7 @@
 
 This project is done as part of the Infosys_springboot Internship .
 
-Challenge details - [Link](https://app.powerbi.com/view?r=eyJrIjoiNjg3YjhiYzEtNzUzNy00YTM4LWEyNTAtNDIzOTI4OWRlODEzIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
+Challenge details - [Link](https://drive.google.com/file/d/1tZz18PjYEBlzxa-EnTrgArrVOx0Lkcub/view?usp=drive_link)
 
 Live Dashboard - [Link](https://app.powerbi.com/view?r=eyJrIjoiNjg3YjhiYzEtNzUzNy00YTM4LWEyNTAtNDIzOTI4OWRlODEzIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
 
