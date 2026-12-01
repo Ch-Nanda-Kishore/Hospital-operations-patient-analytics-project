@@ -32,18 +32,18 @@ Presentation - link
 
 ## Data Model
 
-<img src="DOCUMENTS/AtliQ_Grands_support_files/data_model.png" width="800">
+<img src="Support_files/HM_data_model.png" width="800">
 
 
 ## Dashboard Design
 
 
-<img src="DOCUMENTS/AtliQ_Grands_support_files/image1.png" width="800">
-<img src="DOCUMENTS/AtliQ_Grands_support_files/image2.png" width="800">
-<img src="DOCUMENTS/AtliQ_Grands_support_files/image3.png" width="800">
-<img src="DOCUMENTS/AtliQ_Grands_support_files/image4.png" width="800">
-<img src="DOCUMENTS/AtliQ_Grands_support_files/image5.png" width="800">
-<img src="DOCUMENTS/AtliQ_Grands_support_files/image6.png" width="800">
+<img src="Support_files/image1.png" width="800">
+<img src="Support_files/image2.png" width="800">
+<img src="Support_files/image3.png" width="800">
+<img src="Support_files/image4.png" width="800">
+<img src="Support_files/image5.png" width="800">
+
 
 
 
